@@ -1,3 +1,97 @@
-node_modules/
-.env
 .history
+
+# ENVIRONMENT & SECRETS
+.env
+.env.local
+.env.development
+.env.production
+.env.staging
+.env.test
+*.pem
+*.key
+*.cert
+
+# DEPENDENCIES
+node_modules/
+.pnp
+.pnp.js
+.yarn/cache
+.yarn/unplugged
+.yarn/build-state.yml
+.yarn/install-state.gz
+
+# MASTRA BUILD & RUNTIME OUTPUT
+.mastra/
+dist/
+
+# MASTRA DATABASE (LibSQL / SQLite)
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+
+# TYPESCRIPT
+*.tsbuildinfo
+tsconfig.tsbuildinfo
+
+# LOGS
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# OS & EDITOR ARTIFACTS
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+
+# VS Code
+.vscode/
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# JetBrains (WebStorm, IntelliJ)
+.idea/
+*.iml
+
+# Vim / Emacs
+*.swp
+*.swo
+.#*
+\#*#
+
+# PACKAGE MANAGER LOCKS
+yarn.lock
+pnpm-lock.yaml
+
+# TESTING & COVERAGE
+coverage/
+.nyc_output/
+*.lcov
+
+# MISC
+.cache/
+.temp/
+.tmp/
+tmp/
+temp/
